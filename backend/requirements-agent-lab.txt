@@ -1,0 +1,3 @@
+# Required by the integrated workout agent and its tests.
+pydantic-ai-slim[openai,ag-ui]==2.77.0
+ag-ui-protocol==1.0.0

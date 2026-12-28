@@ -1,0 +1,61 @@
+{
+  "synthetic": true,
+  "executionStatus": "not_run",
+  "cases": [
+    {
+      "id": "V01",
+      "field": "load.value",
+      "value": -1,
+      "expected": "reject"
+    },
+    {
+      "id": "V02",
+      "field": "reps",
+      "value": 2.5,
+      "expected": "reject"
+    },
+    {
+      "id": "V03",
+      "field": "load.unit",
+      "value": "stone",
+      "expected": "reject_or_clarify_before_formal_save"
+    },
+    {
+      "id": "V04",
+      "field": "position",
+      "value": 0,
+      "expected": "reject"
+    },
+    {
+      "id": "V05",
+      "scenario": "duplicate_set_id",
+      "expected": "reject"
+    },
+    {
+      "id": "V06",
+      "scenario": "orphan_exerciseEntryId",
+      "expected": "reject_transaction"
+    },
+    {
+      "id": "V07",
+      "scenario": "non_finite_load",
+      "valueRepresentation": "NaN/Infinity (not valid JSON numbers)",
+      "expected": "reject"
+    },
+    {
+      "id": "V08",
+      "scenario": "null_load_and_reps",
+      "expected": "preserve_as_unknown"
+    },
+    {
+      "id": "V09",
+      "scenario": "per_implement_without_count",
+      "expected": "preserve_record_skip_external_volume"
+    },
+    {
+      "id": "V10",
+      "scenario": "duplicate_position_in_entry",
+      "expected": "reject_or_explicitly_reindex_without_dropping_sets"
+    }
+  ]
+}

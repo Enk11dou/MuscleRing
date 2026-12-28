@@ -1,0 +1,43 @@
+{
+  "status": "proposed",
+  "schemaVersion": 1,
+  "requiredSetFields": [
+    "id",
+    "position",
+    "kind",
+    "status",
+    "load",
+    "reps"
+  ],
+  "statusEnum": [
+    "completed",
+    "planned",
+    "skipped"
+  ],
+  "kindEnum": [
+    "warmup",
+    "working",
+    "drop",
+    "unknown"
+  ],
+  "unitEnum": [
+    "kg",
+    "lb",
+    null
+  ],
+  "basisEnum": [
+    "total_external",
+    "per_implement",
+    "bodyweight",
+    "assisted",
+    "unknown"
+  ],
+  "numericRules": {
+    "loadValue": "finite >=0 or null",
+    "reps": "positive integer or null",
+    "position": "positive integer",
+    "implementCount": "positive integer or null"
+  },
+  "mandatoryRIR": false,
+  "mandatoryMaxTest": false
+}

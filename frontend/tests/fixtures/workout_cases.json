@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "W01",
+      "rawText": "卧推 20kg×15、40kg×10、45kg×8、40kg×9；第一组热身，均为总外部重量",
+      "exerciseId": "fixture_bench",
+      "sets": [
+        {
+          "id": "s1",
+          "position": 1,
+          "kind": "warmup",
+          "status": "completed",
+          "load": {
+            "value": 20,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 15
+        },
+        {
+          "id": "s2",
+          "position": 2,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 40,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 10
+        },
+        {
+          "id": "s3",
+          "position": 3,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 45,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 8
+        },
+        {
+          "id": "s4",
+          "position": 4,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 40,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 9
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 4,
+        "completedSetCount": 4,
+        "externalVolume": {
+          "subtotalKgReps": 1420,
+          "partial": false,
+          "skippedSetIds": []
+        },
+        "syntheticCoverage": {
+          "mapReady": true,
+          "regionCounts": {
+            "abstract_a": 4,
+            "abstract_b": 4,
+            "abstract_c": 0
+          },
+          "coveredTargetCount": 2,
+          "targetCount": 3,
+          "ratio": 0.6666666666666666
+        },
+        "experimentalLoadScore": {
+          "enabled": false,
+          "value": null,
+          "formulaVersion": null,
+          "reason": "formula_pending"
+        }
+      },
+      "editExpectations": [
+        {
+          "change": "s3.load.value=50",
+          "subtotalKgReps": 1460
+        },
+        {
+          "change": "then remove s4",
+          "subtotalKgReps": 1100
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "exerciseId": "fixture_bench",
+      "sets": [
+        {
+          "id": "u1",
+          "position": 1,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": null,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 12
+        },
+        {
+          "id": "u2",
+          "position": 2,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 30,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": null
+        },
+        {
+          "id": "u3",
+          "position": 3,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 20,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 10
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 3,
+        "completedSetCount": 3,
+        "externalVolume": {
+          "subtotalKgReps": 200,
+          "partial": true,
+          "skippedSetIds": [
+            "u1",
+            "u2"
+          ]
+        },
+        "experimentalLoadScore": {
+          "enabled": false,
+          "value": null,
+          "formulaVersion": null,
+          "reason": "formula_pending"
+        }
+      }
+    },
+    {
+      "id": "W03",
+      "exerciseId": "fixture_bench",
+      "sets": [
+        {
+          "id": "lb1",
+          "position": 1,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 100,
+            "unit": "lb",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 10
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 1,
+        "completedSetCount": 1,
+        "normalizedExternalKg": [
+          45.359237
+        ],
+        "externalVolume": {
+          "subtotalKgReps": 453.59237,
+          "partial": false,
+          "skippedSetIds": []
+        }
+      }
+    },
+    {
+      "id": "W04",
+      "exerciseId": "fixture_bench",
+      "sets": [
+        {
+          "id": "d1",
+          "position": 1,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": 20,
+            "unit": "kg",
+            "basis": "per_implement",
+            "implementCount": 2
+          },
+          "reps": 10
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 1,
+        "completedSetCount": 1,
+        "externalVolume": {
+          "subtotalKgReps": 400,
+          "partial": false,
+          "skippedSetIds": []
+        }
+      }
+    },
+    {
+      "id": "W05",
+      "exerciseId": null,
+      "sets": [
+        {
+          "id": "b1",
+          "position": 1,
+          "kind": "working",
+          "status": "completed",
+          "load": {
+            "value": null,
+            "unit": "kg",
+            "basis": "bodyweight",
+            "implementCount": null
+          },
+          "reps": 8
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 1,
+        "completedSetCount": 1,
+        "externalVolume": {
+          "subtotalKgReps": null,
+          "partial": true,
+          "skippedSetIds": [
+            "b1"
+          ]
+        },
+        "productionCoverage": {
+          "mapReady": false,
+          "ratio": null,
+          "unmappedSetIds": [
+            "b1"
+          ]
+        }
+      }
+    },
+    {
+      "id": "W06",
+      "exerciseId": "fixture_bench",
+      "sets": [
+        {
+          "id": "p1",
+          "position": 1,
+          "kind": "working",
+          "status": "planned",
+          "load": {
+            "value": 30,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": 10
+        },
+        {
+          "id": "p2",
+          "position": 2,
+          "kind": "working",
+          "status": "skipped",
+          "load": {
+            "value": null,
+            "unit": "kg",
+            "basis": "total_external",
+            "implementCount": null
+          },
+          "reps": null
+        }
+      ],
+      "expected": {
+        "recordedSetCount": 2,
+        "completedSetCount": 0,
+        "externalVolume": {
+          "subtotalKgReps": null,
+          "partial": false,
+          "skippedSetIds": []
+        }
+      }
+    }
+  ]
+}

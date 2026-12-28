@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "productionAllowed": false,
+  "notice": "抽象集合测试，不代表真实人体分区、动作知识或生理贡献",
+  "version": "fixture-only-1",
+  "targetRegions": [
+    "abstract_a",
+    "abstract_b",
+    "abstract_c"
+  ],
+  "mappings": {
+    "fixture_bench": [
+      "abstract_a",
+      "abstract_b"
+    ]
+  }
+}

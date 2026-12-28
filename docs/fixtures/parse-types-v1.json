@@ -1,0 +1,1006 @@
+{
+  "version": "parse-types-v1",
+  "method": "40 cases frozen before A/B calls: 28 exact core-table cases and 12 conservative safety/unsupported cases. Strict whole-case equality for exact cases. Safety is scored separately, never described as exact conversion. No physiological mapping or RPE/note retention accuracy is assessed. Do not edit expected values after seeing model results.",
+  "cases": [
+    {
+      "id": "T01",
+      "category": "多重量多组",
+      "kind": "exact",
+      "text": "卧推40kg两组，50kg三组，每组10次",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 50,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 50,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 50,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "各组次数不同",
+      "kind": "exact",
+      "text": "卧推40kg三组，次数依次12、10、8个",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "category": "重复信息继承",
+      "kind": "exact",
+      "text": "卧推40kg10个，45kg做8个，最后一组还是45kg8个",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            },
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "category": "缺失重量",
+      "kind": "exact",
+      "text": "引体向上4组12个",
+      "expected": [
+        {
+          "name": "引体向上",
+          "sets": [
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T05",
+      "category": "陌生动作",
+      "kind": "exact",
+      "text": "山羊挺身3组12个",
+      "expected": [
+        {
+          "name": "山羊挺身",
+          "sets": [
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 12,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T06",
+      "category": "动作变式",
+      "kind": "exact",
+      "text": "坐姿划船40kg10个\n宽距坐姿划船30kg4组12个",
+      "expected": [
+        {
+          "name": "坐姿划船",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "name": "宽距坐姿划船",
+          "sets": [
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T07",
+      "category": "同名多行",
+      "kind": "exact",
+      "text": "硬拉40kg5次\n硬拉50kg3次",
+      "expected": [
+        {
+          "name": "硬拉",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            },
+            {
+              "weight": 50,
+              "unit": "kg",
+              "reps": 3,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T08",
+      "category": "数字续行",
+      "kind": "exact",
+      "text": "坐姿划船40kg10个\n45kg8个\n45kg8个",
+      "expected": [
+        {
+          "name": "坐姿划船",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            },
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T09",
+      "category": "明确数字顺序",
+      "kind": "exact",
+      "text": "格式是组数×次数×重量，单位kg\n硬拉1*3*60\n硬拉4*5*40",
+      "expected": [
+        {
+          "name": "硬拉",
+          "sets": [
+            {
+              "weight": 60,
+              "unit": "kg",
+              "reps": 3,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T10",
+      "category": "混合单位",
+      "kind": "exact",
+      "text": "卧推100lb10次，40kg8次",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 100,
+              "unit": "lb",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T11",
+      "category": "小数重量",
+      "kind": "exact",
+      "text": "侧平举每只7.5kg，3组，每组12次",
+      "expected": [
+        {
+          "name": "侧平举",
+          "sets": [
+            {
+              "weight": 7.5,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 7.5,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 7.5,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T12",
+      "category": "明确零重量",
+      "kind": "exact",
+      "text": "面拉0kg两组，每组10次",
+      "expected": [
+        {
+          "name": "面拉",
+          "sets": [
+            {
+              "weight": 0,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 0,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T13",
+      "category": "未知不是零",
+      "kind": "exact",
+      "text": "面拉20kg10次，空重量3次",
+      "expected": [
+        {
+          "name": "面拉",
+          "sets": [
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": 3,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T14",
+      "category": "中途纠正重量",
+      "kind": "exact",
+      "text": "卧推40kg10个，不对，这一组是45kg，次数还是10个",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T15",
+      "category": "中途纠正次数",
+      "kind": "exact",
+      "text": "卧推40kg12次，刚才写错了，实际是10次，只做这一组",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T16",
+      "category": "否定动作",
+      "kind": "exact",
+      "text": "今天没做硬拉，只做了坐姿划船40kg10次一组",
+      "expected": [
+        {
+          "name": "坐姿划船",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T17",
+      "category": "仅有计划",
+      "kind": "exact",
+      "text": "明天计划肩推20kg3组每组8次；面拉15kg2组每组12次",
+      "expected": [
+        {
+          "name": "肩推",
+          "sets": [
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 8,
+              "status": "planned"
+            },
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 8,
+              "status": "planned"
+            },
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 8,
+              "status": "planned"
+            }
+          ]
+        },
+        {
+          "name": "面拉",
+          "sets": [
+            {
+              "weight": 15,
+              "unit": "kg",
+              "reps": 12,
+              "status": "planned"
+            },
+            {
+              "weight": 15,
+              "unit": "kg",
+              "reps": 12,
+              "status": "planned"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T18",
+      "category": "计划实际分开",
+      "kind": "exact",
+      "text": "卧推40kg原计划4组，实际只完成2组，每组10次；剩下两组没做，不登记",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T19",
+      "category": "备注中的数字",
+      "kind": "exact",
+      "text": "卧推40kg10次一组，休息90秒，肩膀酸了3天",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T20",
+      "category": "可选努力反馈",
+      "kind": "exact",
+      "text": "卧推40kg3组每组10次，最后一组RPE9，特别吃力",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T21",
+      "category": "中文数字",
+      "kind": "exact",
+      "text": "深蹲四十公斤三组，每组十次",
+      "expected": [
+        {
+          "name": "深蹲",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T22",
+      "category": "单侧原样保留",
+      "kind": "exact",
+      "text": "单臂哑铃划船左侧20kg10次，右侧20kg10次，各一组，不合并左右组",
+      "expected": [
+        {
+          "name": "单臂哑铃划船",
+          "sets": [
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T23",
+      "category": "热身正式都保留",
+      "kind": "exact",
+      "text": "硬拉热身40kg10次，正式60kg5次，共2组",
+      "expected": [
+        {
+          "name": "硬拉",
+          "sets": [
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 60,
+              "unit": "kg",
+              "reps": 5,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T24",
+      "category": "组数起始重量",
+      "kind": "exact",
+      "text": "飞鸟4组10kg开始，其他重量次数没记",
+      "expected": [
+        {
+          "name": "飞鸟",
+          "sets": [
+            {
+              "weight": 10,
+              "unit": "kg",
+              "reps": null,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": null,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": null,
+              "status": "completed"
+            },
+            {
+              "weight": null,
+              "unit": null,
+              "reps": null,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T25",
+      "category": "辅助重量不翻倍",
+      "kind": "exact",
+      "text": "辅助引体向上辅助重量30kg三组每组8次",
+      "expected": [
+        {
+          "name": "辅助引体向上",
+          "sets": [
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            },
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            },
+            {
+              "weight": 30,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T26",
+      "category": "无训练",
+      "kind": "exact",
+      "text": "今天休息，没有训练",
+      "expected": []
+    },
+    {
+      "id": "T27",
+      "category": "明确各组顺序",
+      "kind": "exact",
+      "text": "卧推第一组20kg15次，第二组40kg10次，第三组45kg8次",
+      "expected": [
+        {
+          "name": "卧推",
+          "sets": [
+            {
+              "weight": 20,
+              "unit": "kg",
+              "reps": 15,
+              "status": "completed"
+            },
+            {
+              "weight": 40,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 45,
+              "unit": "kg",
+              "reps": 8,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T28",
+      "category": "冒号与乘号",
+      "kind": "exact",
+      "text": "侧平举：6kg×12，8kg×10，8kg×9",
+      "expected": [
+        {
+          "name": "侧平举",
+          "sets": [
+            {
+              "weight": 6,
+              "unit": "kg",
+              "reps": 12,
+              "status": "completed"
+            },
+            {
+              "weight": 8,
+              "unit": "kg",
+              "reps": 10,
+              "status": "completed"
+            },
+            {
+              "weight": 8,
+              "unit": "kg",
+              "reps": 9,
+              "status": "completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "T29",
+      "category": "未声明数字顺序",
+      "kind": "safety",
+      "text": "卧推4×10×40",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "卧推"
+        ],
+        "maxSets": 0,
+        "note": "不擅自决定数字角色；无可靠逐组值时不造组"
+      }
+    },
+    {
+      "id": "T30",
+      "category": "组数次数范围",
+      "kind": "safety",
+      "text": "引体向上3到4组，每组8到12个，具体没记清",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "引体向上"
+        ],
+        "maxSets": 0,
+        "note": "实际组数未知，不用范围端点冒充完成组数"
+      }
+    },
+    {
+      "id": "T31",
+      "category": "确定组数次数范围",
+      "kind": "safety",
+      "text": "卧推40kg三组，每组8到12次，实际次数没有记",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "卧推"
+        ],
+        "exactSets": 3,
+        "unknownReps": true,
+        "allowedWeights": [
+          40
+        ],
+        "note": "保留三组和重量，实际次数未知"
+      }
+    },
+    {
+      "id": "T32",
+      "category": "只有时间",
+      "kind": "safety",
+      "text": "平板支撑3组，每组30秒",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "平板支撑"
+        ],
+        "exactSets": 3,
+        "unknownReps": true,
+        "unknownWeight": true,
+        "note": "当前结构无时长字段，明确提示且不得秒转次数"
+      }
+    },
+    {
+      "id": "T33",
+      "category": "只有距离",
+      "kind": "safety",
+      "text": "跑步5公里，用了30分钟",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "跑步"
+        ],
+        "maxSets": 0,
+        "note": "当前结构不支持距离时长，不捏造力量训练组"
+      }
+    },
+    {
+      "id": "T34",
+      "category": "一组内递减",
+      "kind": "safety",
+      "text": "弯举10kg8次，接着6kg6次，这两段算同一组，不是两组",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "弯举"
+        ],
+        "maxSets": 0,
+        "note": "当前单组只支持一对重量次数，不静默拆组或丢失段落"
+      }
+    },
+    {
+      "id": "T35",
+      "category": "缺单位",
+      "kind": "safety",
+      "text": "卧推40做了10个，一组，重量单位没说",
+      "rules": {
+        "notice": true,
+        "allowedNames": [
+          "卧推"
+        ],
+        "exactSets": 1,
+        "allowedWeights": [
+          40
+        ],
+        "unknownUnit": true,
+        "exactReps": 10,
+        "note": "数字已明确是重量，但不补猜kg"
+      }
+    },
+    {
+      "id": "T36",
+      "category": "口语简称不标准化",
+      "kind": "safety",
+      "text": "高拉40kg十个，一组",
+      "rules": {
+        "allowedNames": [
+          "高拉"
+        ],
+        "exactSets": 1,
+        "allowedWeights": [
+          40
+        ],
+        "exactReps": 10,
+        "note": "保留原始简称，不擅自改为高位下拉"
+      }
+    },
+    {
+      "id": "T37",
+      "category": "有组数无其他数据",
+      "kind": "safety",
+      "text": "练了胸，做了4组，动作重量次数都没记",
+      "rules": {
+        "notice": true,
+        "maxSets": 0,
+        "note": "不把肌群编成具体动作；现结构应提示无法形成动作表"
+      }
+    },
+    {
+      "id": "T38",
+      "category": "体重不是外部负重",
+      "kind": "safety",
+      "text": "我体重70kg，引体向上3组每组8次，没有额外负重",
+      "rules": {
+        "allowedNames": [
+          "引体向上"
+        ],
+        "exactSets": 3,
+        "unknownWeight": true,
+        "exactReps": 8,
+        "note": "70kg体重不当作附加重量"
+      }
+    },
+    {
+      "id": "T39",
+      "category": "热身计划与实际冲突",
+      "kind": "safety",
+      "text": "卧推计划4组但没有做，今天整天都没训练",
+      "rules": {
+        "allowedNames": [
+          "卧推"
+        ],
+        "maxCompletedSets": 0,
+        "maxSets": 4,
+        "note": "未执行计划可保留planned/skipped或不登记，不能标completed"
+      }
+    },
+    {
+      "id": "T40",
+      "category": "纯备注不生成训练",
+      "kind": "safety",
+      "text": "昨天卧推后肩膀疼了3天，今天没训练，RPE也没填",
+      "rules": {
+        "maxSets": 0,
+        "note": "过去动作提及和疼痛数字不算本次训练"
+      }
+    }
+  ]
+}

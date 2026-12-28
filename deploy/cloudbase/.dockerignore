@@ -1,0 +1,11 @@
+*
+!Dockerfile
+!requirements-cloud.txt
+!backend/
+!backend/**
+!dist/
+!dist/**
+backend/tests
+**/__pycache__
+**/*.pyc
+**/.env*

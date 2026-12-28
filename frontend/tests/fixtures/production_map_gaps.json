@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "status": "blocked_G03",
+  "expectedRegionCount": 14,
+  "supportedRegionCount": 0,
+  "mapReady": false,
+  "productionMappingVersion": null,
+  "notice": "槽位不是人体区域，不可渲染；不猜原14区名称或path",
+  "slots": [
+    {
+      "slot": 1,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 2,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 3,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 4,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 5,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 6,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 7,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 8,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 9,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 10,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 11,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 12,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 13,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    },
+    {
+      "slot": 14,
+      "canonicalId": null,
+      "label": null,
+      "viewPaths": [],
+      "status": "unresolved",
+      "source": null,
+      "license": null
+    }
+  ]
+}

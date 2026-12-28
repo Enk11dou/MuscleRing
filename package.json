@@ -1,0 +1,40 @@
+{
+  "name": "musclering",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.13.0 <25"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test frontend/tests/*.test.ts",
+    "test:browser": "playwright test",
+    "dev": "vite --configLoader native --host 127.0.0.1 --port 5173 --strictPort",
+    "dev:test": "vite --configLoader native --host 127.0.0.1 --port 4173 --strictPort",
+    "build": "npm run typecheck && vite build --configLoader native",
+    "backend": "node scripts/run-backend.mjs",
+    "start": "node scripts/run-backend.mjs",
+    "test:api": "node scripts/run-backend.mjs test",
+    "check": "npm run build && npm test && npm run test:api && npm run test:browser",
+    "dev:lan": "node scripts/dev-lan.mjs",
+    "package:cloudbase": "node scripts/package-cloudbase.mjs",
+    "evaluate:parse": "node scripts/evaluate-hybrid.mjs",
+    "evaluate:parse-types": "node scripts/evaluate-parse-types.mjs",
+    "start:agent-lab": "node scripts/run-backend.mjs agent-lab"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  },
+  "dependencies": {
+    "@ag-ui/client": "1.0.5",
+    "js-rich-body-highlighter": "0.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
