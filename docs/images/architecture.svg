@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-labelledby="title desc">
+  <title id="title">MuscleRing 训练记录的数据流</title>
+  <desc id="desc">浏览器在本机保存训练并计算统计。可选的 AI 助手通过 AG-UI 与训练草稿交互。</desc>
+  <defs>
+    <marker id="tip" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="8" refY="5" orient="auto-start-reverse">
+      <path d="M1 1 9 5 1 9" fill="none" stroke="#beff28" stroke-width="1.8"/>
+    </marker>
+    <style>
+      text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;fill:#f6f7fa;font-size:20px;font-weight:600;text-anchor:middle}
+      .small{font-size:16px;font-weight:400;fill:#bbc1c8}
+      .line{stroke:#beff28;stroke-width:2;marker-end:url(#tip)}
+      .label{font-size:16px;fill:#beff28;text-anchor:start}
+    </style>
+  </defs>
+  <rect width="900" height="310" rx="16" fill="#0e1012"/>
+  <text class="label" x="32" y="38">浏览器 · 本地记录</text>
+  <g fill="#1b1e22" stroke="#3d4249">
+    <rect x="32" y="56" width="210" height="88" rx="12"/>
+    <rect x="345" y="56" width="210" height="88" rx="12"/>
+    <rect x="658" y="56" width="210" height="88" rx="12"/>
+    <rect x="32" y="210" width="210" height="76" rx="12"/>
+    <rect x="345" y="210" width="210" height="76" rx="12"/>
+  </g>
+  <text x="137" y="94">训练草稿</text><text class="small" x="137" y="121">React · TypeScript</text>
+  <text x="450" y="94">训练历史</text><text class="small" x="450" y="121">IndexedDB</text>
+  <text x="763" y="94">肌群图与统计</text><text class="small" x="763" y="121">组数 · 吨位 · 趋势</text>
+  <path class="line" d="M254 106H332"/><text class="small" x="293" y="91">确认保存</text>
+  <path class="line" d="M567 106H645"/><text class="small" x="606" y="91">本地计算</text>
+  <path class="line" marker-start="url(#tip)" d="M137 154V200"/><text class="small" x="178" y="182">AG-UI</text>
+  <text x="137" y="243">FastAPI</text><text class="small" x="137" y="268">Pydantic AI</text>
+  <path class="line" marker-start="url(#tip)" d="M254 248H332"/>
+  <text x="450" y="255">DeepSeek</text>
+  <text class="label" x="658" y="241">AI 助手 · 可选</text>
+  <text class="small" x="658" y="268" style="text-anchor:start">仅通过草稿修改训练单</text>
+</svg>
